@@ -1,3 +1,2 @@
- athena_train/
-chroma.sqlite3
-4cba8e1a-b691-47ef-8e61-50699ef52a39/
+athena_data/
+__pycache__/
