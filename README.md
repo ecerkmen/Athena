@@ -123,4 +123,4 @@ Athena/
 
 Ece Erkmen (github.com/ecerkmen)
 
-Claude (Anthropic): architectural guidance and Socratic mentorship throughout development. An independent project. Not affiliated with or endorsed by Anthropic.
+Claude (Anthropic): architectural guidance and Socratic mentorship throughout development, and this README. An independent project. Not affiliated with or endorsed by Anthropic.
